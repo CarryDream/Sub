@@ -305,7 +305,7 @@ async function browseArticles() {
       if (result.code === 1) {
         successCount++;
         const fullTitle = result.data?.name ?? "";
-        log("浏览", `${String(successCount).padStart(2, "0")}/${browseTarget} ✅  ID=${articleId} | ${clipText(fullTitle, 18) || "无标题"}`);
+        log("浏览", `${String(successCount)}/${browseTarget} ✅ ${clipText(fullTitle, 12) || "无标题"}`);
         if (!sharedTitle && fullTitle) sharedTitle = fullTitle;
       } else {
         logWarn("浏览", `ID=${articleId} code=${result.code}，跳过`);
@@ -335,7 +335,7 @@ async function shareArticle(title) {
   }
 
   const shareUrl = `https://yidian.xiangerxue.cn/api/user/recordShareTime?memo=${encodeURIComponent(title)}`;
-  log("分享", `分享文章: ${clipText(title, 20)}`);
+  log("分享", `分享文章: ${clipText(title, 12)}`);
 
   let response;
   try {
