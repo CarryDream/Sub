@@ -5,11 +5,11 @@
 #!feedback=https://t.me/NobyDa_Chat/
 #!author=𝐎𝐍𝐙𝟑𝐕
 #!homepage=https://github.com/Yuheng0101/X/tree/main/Tasks/cloud139
-#!updateAt=2026-03-11 14:26:08
+#!updateAt=2026-12-21 21:46:08
 #!version=1.0.0
 
 [Script]
-中国移动云盘抓取 = type=http-request,pattern=^https?:\/\/user-njs\.yun\.139\.com\/user\/getUser,script-path=https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/cloud139/dist/capture.js,timeout=60
+中国移动云盘抓取 = type=http-request,pattern=^https?:\/\/user-njs\.yun\.139\.com\/user\/getUser,script-path=https://raw.githubusercontent.com/CarryDream/Sub/main/Tasks/cloud139/dist/capture.js,timeout=60
 
 [MITM]
 hostname = %APPEND% user-njs.yun.139.com
